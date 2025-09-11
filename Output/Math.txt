@@ -1,0 +1,129 @@
+Making Math Courses
+Math 114
+Elementary Calculus I
+Prereq: None
+---------------
+Math 115
+Elementary Calculus II
+Prereq: [Math 114]
+---------------
+Math 120
+Basic Linear Algebra I
+Prereq: None
+---------------
+Math 125
+Linear Algebra I
+Prereq: None
+---------------
+Math 160
+Higher Arithmetic
+Prereq: None
+---------------
+Math 200
+Fundamental Concepts of Math
+Prereq: [Math 125, Math 120, Math 114]
+---------------
+Math 214
+Intermediate Calculus I
+Prereq: [Math 125, Math 120, Math 115, Math 114]
+---------------
+Math 215
+Intermediate Calculus II
+Prereq: [Math 214, Math 125, Math 120, Math 115, Math 114]
+---------------
+Math 223
+Introduction to Combinatorics
+Prereq: [Math 125, Math 120, Math 115, Math 114]
+---------------
+Math 225
+Linear Algebra II
+Prereq: [Math 125, Math 120]
+---------------
+Math 228
+Algebra: Introduction to Ring Theory
+Prereq: [Math 200, Math 125, Math 120, Math 114]
+---------------
+Math 229
+Abstract Algebra I
+Prereq: [Math 200, Math 125, Math 120, Math 114]
+---------------
+Math 241
+Geometry
+Prereq: [Math 125, Math 120, Math 115, Math 114]
+---------------
+Math 310
+Real Analysis
+Prereq: [Math 214, Math 200, Math 125, Math 120, Math 115, Math 114]
+---------------
+Math 311
+Theory of Functions of a Complex Variable
+Prereq: [Math 215, Math 214, Math 125, Math 120, Math 115, Math 114]
+---------------
+Math 320
+Elementary Number Theory
+Prereq: [Math 200, Math 125, Math 120, Math 114]
+---------------
+Math 321
+Fields and Modules
+Prereq: [Math 228, Math 225, Math 200, Math 125, Math 120, Math 114]
+---------------
+Math 325
+Matrix Theory and Applications
+Prereq: [Math 225, Math 125, Math 120, Math 114]
+---------------
+Math 329
+Abstract Algebra II
+Prereq: [Math 229, Math 200, Math 125, Math 120, Math 114]
+---------------
+Math 330
+Ordinary Differential Equations
+Prereq: [Math 214, Math 125, Math 120, Math 115, Math 114]
+---------------
+Math 335
+Numerical Methods
+Prereq: [Math 214, Math 125, Math 120, Math 115, Math 114]
+---------------
+Math 336
+Introduction to Optimization
+Prereq: [Math 214, Math 125, Math 120, Math 115, Math 114]
+---------------
+Math 341
+Modern Geometries
+Prereq: [Math 241, Math 125, Math 120, Math 115, Math 114]
+---------------
+Math 350
+Introduction to Graph Theory
+Prereq: [Math 223, Math 200, Math 125, Math 120, Math 115, Math 114]
+---------------
+Math 361
+History of Mathematics
+Prereq: [Math 241, Math 229, Math 228, Math 225, Math 223, Math 215, Math 214, Math 200, Math 125, Math 120, Math 115, Math 114]
+---------------
+Math 398
+Independent Study
+Prereq: None
+---------------
+Math 410
+Analysis and Topology
+Prereq: [Math 310, Math 225, Math 214, Math 200, Math 125, Math 120, Math 115, Math 114]
+---------------
+Math 420
+Groups and Galois Theory
+Prereq: [Math 321, Math 228, Math 225, Math 200, Math 125, Math 120, Math 114]
+---------------
+Math 428
+Introduction to Galois Theory
+Prereq: [Math 329, Math 229, Math 200, Math 125, Math 120, Math 114]
+---------------
+Math 429
+Introduction to the Theory of Modules
+Prereq: [Math 329, Math 229, Math 200, Math 125, Math 120, Math 114]
+---------------
+Math 430
+Applied Dynamical Systems
+Prereq: [Math 330, Math 310, Math 214, Math 200, Math 125, Math 120, Math 115, Math 114]
+---------------
+Math 436
+Introduction to Partial Differential Equations
+Prereq: [Math 330, Math 310, Math 214, Math 200, Math 125, Math 120, Math 115, Math 114]
+---------------
